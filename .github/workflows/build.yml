@@ -6,7 +6,7 @@ on:
       create_release:
         description: "Create GitHub Release"
         type: boolean
-        default: false
+        default: true
 
 jobs:
   build:
