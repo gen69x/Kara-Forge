@@ -60,8 +60,8 @@ jobs:
       - name: Upload zip
         uses: actions/upload-artifact@v4
         with:
-          name: Kara-BakaSU-onclite
-          path: kernel_src/Kara-BakaSU-onclite-*.zip
+          name: Kara-ksu-onclite
+          path: kernel_src/Kara-ksu-onclite-*.zip
 
       - name: Upload logs
         if: always()
