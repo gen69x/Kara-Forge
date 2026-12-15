@@ -1,7 +1,7 @@
 {
   "onclite": {
     "kernel_repo": "https://github.com/gen69x/Project-KARA",
-    "kernel_branch": "Kara-BakaSU",
+    "kernel_branch": "Kara",
     "defconfig": "onclite-perf_defconfig",
     "arch": "arm64",
     "clang_version": "proton",
