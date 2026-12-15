@@ -1,7 +1,7 @@
 {
   "onclite": {
-    "kernel_repo": "https://github.com/gen69x/Project-KARA",
-    "kernel_branch": "Kara-nonsu",
+    "kernel_repo": "https://github.com/gen69x/kernel_xiaomi_onclite",
+    "kernel_branch": "los",
     "defconfig": "onclite-perf_defconfig",
     "arch": "arm64",
     "clang_version": "proton",
