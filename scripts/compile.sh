@@ -41,7 +41,7 @@ cp "$IMG" AnyKernel3/
 [ -f out/arch/arm64/boot/dtbo.img ] && cp out/arch/arm64/boot/dtbo.img AnyKernel3/
 
 cd AnyKernel3
-ZIP_NAME="Kara-BakaSU-onclite-$(date +%Y%m%d-%H%M).zip"
+ZIP_NAME="Kara-ksu-onclite-$(date +%Y%m%d-%H%M).zip"
 zip -r9 "../$ZIP_NAME" . -x "*.git*" "README.md"
 cd ..
 
